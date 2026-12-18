@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "key": "chuji",
+    "name": "惩击",
+    "aliases": [
+      "惩戒"
+    ],
+    "pinyin": "chengji",
+    "rank": "LV.1解锁",
+    "desc": "对周围野怪或小兵造成真实伤害（打野位常用）",
+    "icon": "icons/spell-chuji.svg"
+  },
+  {
+    "id": 2,
+    "key": "zhiliaoshu",
+    "name": "治疗术",
+    "aliases": [
+      "治疗"
+    ],
+    "pinyin": "zhiliaoshu",
+    "rank": "LV.3解锁",
+    "desc": "恢复自身与附近友方生命值并短时加速",
+    "icon": "icons/spell-zhiliaoshu.svg"
+  },
+  {
+    "id": 3,
+    "key": "zhongjie",
+    "name": "终结",
+    "aliases": [
+      "斩杀"
+    ],
+    "pinyin": "zhongjie",
+    "rank": "LV.5解锁",
+    "desc": "对低血量目标造成基于已损生命值的真实伤害",
+    "icon": "icons/spell-zhongjie.svg"
+  },
+  {
+    "id": 4,
+    "key": "kuangbao",
+    "name": "狂暴",
+    "aliases": [],
+    "pinyin": "kuangbao",
+    "rank": "LV.5解锁",
+    "desc": "短时间内提升攻击速度、攻击力与吸血效果",
+    "icon": "icons/spell-kuangbao.svg"
+  },
+  {
+    "id": 5,
+    "key": "jipao",
+    "name": "疾跑",
+    "aliases": [
+      "疾步"
+    ],
+    "pinyin": "jipao",
+    "rank": "LV.7解锁",
+    "desc": "短时间内大幅提升移动速度",
+    "icon": "icons/spell-jipao.svg"
+  },
+  {
+    "id": 6,
+    "key": "ganrao",
+    "name": "干扰",
+    "aliases": [],
+    "pinyin": "ganrao",
+    "rank": "LV.11解锁",
+    "desc": "短暂压制敌方防御塔或为己方防御塔提供保护",
+    "icon": "icons/spell-ganrao.svg"
+  },
+  {
+    "id": 7,
+    "key": "yunxuan",
+    "name": "晕眩",
+    "aliases": [
+      "眩晕"
+    ],
+    "pinyin": "yunxuan",
+    "rank": "LV.13解锁",
+    "desc": "对周围敌人施加短暂晕眩与减速效果",
+    "icon": "icons/spell-yunxuan.svg"
+  },
+  {
+    "id": 8,
+    "key": "jinghua",
+    "name": "净化",
+    "aliases": [],
+    "pinyin": "jinghua",
+    "rank": "LV.15解锁",
+    "desc": "解除自身控制及负面状态并获得短暂免控",
+    "icon": "icons/spell-jinghua.svg"
+  },
+  {
+    "id": 9,
+    "key": "shanxian",
+    "name": "闪现",
+    "aliases": [
+      "闪现"
+    ],
+    "pinyin": "shanxian",
+    "rank": "LV.17解锁",
+    "desc": "向指定方向瞬间位移一段距离",
+    "icon": "icons/spell-shanxian.svg"
+  },
+  {
+    "id": 10,
+    "key": "ruohua",
+    "name": "弱化",
+    "aliases": [],
+    "pinyin": "ruohua",
+    "rank": "LV.17解锁",
+    "desc": "降低周围敌人输出并提升自身减伤比例",
+    "icon": "icons/spell-ruohua.svg"
+  },
+  {
+    "id": 11,
+    "key": "chuansong",
+    "name": "传送",
+    "aliases": [],
+    "pinyin": "chuansong",
+    "rank": "LV.25解锁",
+    "desc": "引导后传送至友方防御塔或目标单位附近",
+    "icon": "icons/spell-chuansong.svg"
+  },
+  {
+    "id": 12,
+    "key": "wuxingqianshan",
+    "name": "雾行千山",
+    "aliases": [],
+    "pinyin": "wuxingqianshan",
+    "rank": "特殊技能",
+    "desc": "短时间内进入隐匿状态并提升移动速度",
+    "icon": "icons/spell-wuxingqianshan.svg"
+  }
+]

@@ -1,0 +1,41 @@
+/* Arena Studio v1.10.0 — overlay readability & timer-state polish (loaded last) */
+/* Official BP board: key labels stay readable at 1080p TV distance. */
+.bp-card-lane{font-size:15px!important;line-height:1.25!important;padding:3px 8px!important;font-weight:700!important}
+.bp-card-title{font-size:12px!important;top:38px!important;letter-spacing:.5px!important}
+.bp-card-foot b{font-size:22px!important;line-height:1.25!important}
+.bp-card-foot small{font-size:15px!important;line-height:1.35!important;letter-spacing:.2px!important}
+.bp-side-name small{font-size:13px!important;letter-spacing:1.4px!important;margin-top:4px!important}
+.bp-counts span{font-size:14px!important;padding:5px 10px!important;letter-spacing:.3px!important}
+.bp-ban small{font-size:14px!important;top:72px!important;line-height:1.25!important}
+.bp-ban .bp-ban-empty{font-size:13px!important}
+.bp-turn-side{font-size:16px!important}
+.bp-clock-in small{font-size:12px!important;letter-spacing:3px!important}
+.bp-pre-tag{font-size:12px!important;top:36px!important}
+.bp-pres-info small{font-size:14px!important}
+.bp-pres-info b{font-size:18px!important}
+.bp-step-label{font-size:14px!important;max-width:240px!important}
+.bp-done-tag{font-size:15px!important}
+.ov-rulebar b{font-size:15px!important}
+.ov-rulebar span{font-size:14px!important;line-height:1.45!important}
+.ov-top-ev{font-size:13px!important}
+.ov-top-sub{font-size:13px!important}
+.bp-timer-state{display:inline-flex;align-items:center;justify-content:center;margin-top:10px;padding:5px 14px;border-radius:999px;font-size:14px;font-weight:800;line-height:1.35;white-space:nowrap;border:1px solid transparent;letter-spacing:.3px;max-width:236px;text-align:center}
+.bp-timer-state.is-running{color:#0b5e49;background:#e7f6ef;border-color:#b8e0cf}
+.bp-timer-state.is-paused{color:#754c00;background:#fff4dc;border-color:#eed39d}
+.bp-timer-state.is-expired{color:#97162c;background:#ffe8eb;border-color:#f1a5b1}
+.bp-timer-state.is-idle{color:#475f71;background:#eef3f6;border-color:#d7e1e8}
+.bp-clock.is-expired .bp-clock-in span{color:#b01e36!important}
+.bp-clock.is-expired .bp-clock-in small{color:#a7192f!important}
+/* Lineup & other broadcast labels */
+.lu-head-team small{font-size:12px!important}
+.lu-card-foot b{font-size:20px!important}
+.lu-card-foot small{font-size:15px!important}
+.lu-center-box b{font-size:14px!important}
+.lu-center-box small{font-size:12px!important}
+/* Self-drawn scene legibility */
+.scn-lu-spell.smite{color:#06364c!important;text-shadow:0 1px 0 rgba(255,255,255,.35)!important;font-weight:800!important}
+.scn-pg-kda small{font-size:13px!important;color:#6d5a35!important}
+.scn-lu-foot{color:#32485c!important}
+.scn-lu-meta{color:#32485c!important}
+/* Reduced motion for newly polished states */
+@media (prefers-reduced-motion: reduce){.bp-timer-state,.bp-preview-card{transition:none!important}}

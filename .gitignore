@@ -1,0 +1,16 @@
+# dependencies (project has none at runtime; tools may use local installs)
+node_modules/
+
+# runtime data and generated test artifacts
+data/
+tests/out/
+tests/results/
+tests/screenshots/
+assets/music/tools/_wav/
+
+# local environment / logs / OS cruft
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

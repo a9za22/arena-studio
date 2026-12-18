@@ -1,0 +1,85 @@
+/* ARENA STUDIO v1.9.0 — 房间内非导播台页面统一为工作台外壳
+   顶栏通栏白底 54px；左侧悬浮白色圆角导航轨；内容区浅灰蓝底 + 白卡片。
+   保留所有既有 DOM 类名与页面功能，仅在 data-view=room 时生效。 */
+#app[data-view="room"] { background: #edf2f6; color: #1a2b3a; }
+#app[data-view="room"] > .main { margin-left: 102px; width: auto; min-height: 100vh; padding-top: 54px; box-sizing: border-box; }
+
+/* ── 顶部通栏 ── */
+#app[data-view="room"] #topbar { position: fixed; left: 0; right: 0; top: 0; height: 54px; margin: 0; padding: 0 16px; display: flex; align-items: center; background: #ffffff; border-bottom: 1px solid #e2eaf0; box-shadow: 0 1px 0 rgba(15, 35, 55, .02); z-index: 30; box-sizing: border-box; overflow: hidden; }
+#app[data-view="room"] #topbar .tb-row { margin: 0; padding: 0; border: none; min-height: 0; height: 54px; }
+#app[data-view="room"] #topbar .tb-tools-row { display: none !important; }
+#app[data-view="room"] #topbar .tb-main-row { display: flex; align-items: center; gap: 8px; width: 100%; flex-wrap: nowrap; overflow: hidden; }
+#app[data-view="room"] #topbar .tb-room { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 0 1 auto; }
+#app[data-view="room"] #topbar .code-chip { display: inline-flex; align-items: center; height: 28px; padding: 0 10px; border-radius: 8px; border: 1px solid #d3e4ea; background: #eef7f9; color: #0b6681; font-family: var(--mono); font-size: 11.5px; font-weight: 700; letter-spacing: .05em; cursor: pointer; flex: none; }
+#app[data-view="room"] #topbar .code-chip:hover { background: #e0f1f5; }
+#app[data-view="room"] #topbar .tb-title { font-size: 13.5px; font-weight: 700; color: #1a2b3a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 280px; line-height: 1.2; }
+#app[data-view="room"] #topbar .tb-sub { display: none; }
+#app[data-view="room"] #topbar .conn { display: inline-flex; align-items: center; gap: 5px; height: 24px; padding: 0 9px; border-radius: 999px; background: #eaf7f1; color: #11735a; font-size: 10.5px; font-weight: 600; white-space: nowrap; flex: none; }
+#app[data-view="room"] #topbar .conn .dot { width: 6px; height: 6px; border-radius: 50%; background: #17a673; box-shadow: 0 0 0 3px rgba(23, 166, 115, .14); }
+#app[data-view="room"] #topbar .rev-chip { display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 999px; background: #f2f6f9; color: #8495a3; font-family: var(--mono); font-size: 10px; white-space: nowrap; flex: none; }
+#app[data-view="room"] #topbar .tb-score { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 9px; border-radius: 9px; border: 1px solid #e2eaf0; background: #f7fafc; font-size: 11px; font-weight: 600; color: #344c5e; white-space: nowrap; flex: none; }
+#app[data-view="room"] #topbar .tb-score b { font-size: 14px; font-weight: 750; color: #162b3a; font-variant-numeric: tabular-nums; }
+#app[data-view="room"] #topbar .tb-score .dim { color: #9aabb8; }
+#app[data-view="room"] #topbar .tb-score .ts-blue { color: #2f62c4; }
+#app[data-view="room"] #topbar .tb-score .ts-red { color: #b33652; }
+#app[data-view="room"] #topbar .tag { display: inline-flex; align-items: center; height: 23px; padding: 0 8px; border-radius: 7px; border: 1px solid #e1ebf0; background: #f2f7f9; color: #5c7486; font-size: 10.5px; font-weight: 600; white-space: nowrap; flex: none; }
+#app[data-view="room"] #topbar .tag.tag-accent { background: #e4f1f4; border-color: #c5e2e9; color: #0b6681; }
+#app[data-view="room"] #topbar .tag.tag-warn { background: #fff4e3; border-color: #f2d5a4; color: #945c05; }
+#app[data-view="room"] #topbar .tb-spacer { flex: 1 1 auto; min-width: 0; }
+#app[data-view="room"] #topbar .btn { display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 10px; border: 1px solid #d6e2ea; border-radius: 9px; background: #ffffff; color: #33495b; font-size: 12px; font-weight: 500; white-space: nowrap; cursor: pointer; flex: none; transition: background-color .16s, border-color .16s, color .16s, transform .16s var(--ease-out, cubic-bezier(.22,1,.36,1)); }
+#app[data-view="room"] #topbar .btn:hover { background: #f2f9fb; border-color: #bcdbe4; color: #0b6681; transform: translateY(-1px); }
+#app[data-view="room"] #topbar .btn-ghost { width: 30px; padding: 0; justify-content: center; }
+#app[data-view="room"] #topbar .btn svg { color: #5c7486; }
+
+/* ── 左侧悬浮导航轨 ── */
+#app[data-view="room"] > #sidebar { position: fixed; left: 12px; top: 66px; width: 88px; height: calc(100vh - 80px); min-height: 0; margin: 0; padding: 10px 7px 8px; display: flex; flex-direction: column; gap: 4px; border: 1px solid #e2eaf0; border-radius: 16px; background: #ffffff; box-shadow: 0 6px 20px rgba(16, 42, 64, .05); z-index: 25; overflow: hidden; box-sizing: border-box; }
+#app[data-view="room"] > #sidebar .rail-head { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; margin-bottom: 2px; padding: 0; }
+#app[data-view="room"] > #sidebar .rail-brand { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(150deg, #1399b8, #0e7490); color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; box-shadow: 0 3px 8px rgba(14, 116, 144, .22); }
+#app[data-view="room"] > #sidebar .rail-ver { font-family: var(--mono); font-size: 9px; color: #93a5b3; letter-spacing: .03em; }
+#app[data-view="room"] > #sidebar .rail-nav { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 2px; overflow: hidden; padding: 0; }
+#app[data-view="room"] > #sidebar .rail-nav .nav-item { position: relative; flex: 1 1 0; min-height: 0; max-height: 76px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 4px 2px; border: 1px solid transparent; border-radius: 12px; background: transparent; color: #667d90; font-size: 11px; cursor: pointer; transition: background-color .18s, color .18s, border-color .18s, box-shadow .18s, transform .18s cubic-bezier(.22,1,.36,1); }
+#app[data-view="room"] > #sidebar .rail-nav .nav-item .rail-ico { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 24px; color: inherit; }
+#app[data-view="room"] > #sidebar .rail-nav .nav-item .rail-label { font-size: 11px; line-height: 1.25; white-space: nowrap; }
+#app[data-view="room"] > #sidebar .rail-nav .nav-item:hover { background: #f2f8fa; color: #2b4a5d; }
+#app[data-view="room"] > #sidebar .rail-nav .nav-item:hover .rail-ico { transform: translateY(-1px); }
+#app[data-view="room"] > #sidebar .rail-nav .nav-item.active { background: linear-gradient(150deg, #eaf7fa, #d8eef4); border-color: #bfe1e9; color: #0b6681; font-weight: 700; box-shadow: 0 3px 8px rgba(14, 116, 144, .10); }
+#app[data-view="room"] > #sidebar .rail-nav .nav-item.active::before { content: ''; position: absolute; left: -1px; top: 30%; bottom: 30%; width: 3px; border-radius: 0 3px 3px 0; background: #0e7490; }
+#app[data-view="room"] > #sidebar .rail-nav .nav-item.active .rail-ico svg { animation: stgRailIn .36s cubic-bezier(.22,1,.36,1); }
+#app[data-view="room"] > #sidebar .rail-foot { flex: none; display: flex; flex-direction: column; align-items: center; gap: 3px; padding-top: 6px; border-top: 1px solid #edf2f5; }
+#app[data-view="room"] > #sidebar .rail-btn { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 4px; width: 100%; height: 26px; padding: 0; border: none; border-radius: 8px; background: transparent; color: #667d90; font-size: 10.5px; line-height: 1; cursor: pointer; transition: background-color .15s, color .15s; }
+#app[data-view="room"] > #sidebar .rail-btn svg { width: 14px; height: 14px; flex: none; }
+#app[data-view="room"] > #sidebar .rail-btn span { line-height: 1.2; }
+#app[data-view="room"] > #sidebar .rail-btn:hover { background: #f2f8fa; color: #0b6681; }
+#app[data-view="room"] > #sidebar .rail-code { margin-top: 2px; padding: 2px 7px; border: 1px solid #d5e7ec; border-radius: 6px; background: #edf6f8; color: #0b6681; font-family: var(--mono); font-size: 9.5px; font-weight: 700; letter-spacing: .04em; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ── 内容区 ── */
+#app[data-view="room"] #page { width: auto; max-width: none; margin: 0; padding: 14px 18px 28px 16px; box-sizing: border-box; min-width: 0; }
+#app[data-view="room"] #page .page-head h1, #app[data-view="room"] #page > .page-head h1 { font-size: 22px; font-weight: 750; letter-spacing: -.01em; color: #172b3b; }
+#app[data-view="room"] #page .page-head .page-desc, #app[data-view="room"] #page .page-head > p { color: #738797; font-size: 12.5px; }
+#app[data-view="room"] #page .card { border: 1px solid #e2eaf0; border-radius: 16px; background: #ffffff; box-shadow: 0 8px 22px rgba(15, 35, 55, .05); }
+#app[data-view="room"] #page .card.music-now { background: linear-gradient(100deg, #0b2530, #0f3f4c); border-color: rgba(255, 255, 255, .06); color: #e6f8fb; box-shadow: 0 10px 26px rgba(11, 37, 48, .22); }
+#app[data-view="room"] #page .card.music-now .btn { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .22); color: #eaf9fc; }
+#app[data-view="room"] #page .card.music-now .btn:hover { background: rgba(255, 255, 255, .2); }
+#app[data-view="room"] #page .card.music-now .btn-primary { background: #0e7490; border-color: #0e7490; color: #ffffff; }
+#app[data-view="room"] #page .card.music-now .btn-primary:hover { background: #1191b0; }
+#app[data-view="room"] #page .card.card-pad { padding: 16px 18px; }
+#app[data-view="room"] #page .card h3, #app[data-view="room"] #page .sec-title { letter-spacing: .01em; }
+#app[data-view="room"] #page .btn { border-radius: 9px; font-weight: 500; }
+#app[data-view="room"] #page .btn-primary { background: linear-gradient(135deg, #1191b0, #0e7490); border-color: #0c7591; color: #fff; box-shadow: 0 4px 12px rgba(14, 116, 144, .22); }
+#app[data-view="room"] #page .btn-primary:hover { background: linear-gradient(135deg, #0fa2c4, #0b829f); }
+#app[data-view="room"] #page .btn:not(.btn-primary):not(.btn-danger):not(.btn-dark):hover { border-color: #b5d9e3; background: #f5fafb; color: #0b6681; }
+#app[data-view="room"] #page input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), #app[data-view="room"] #page select, #app[data-view="room"] #page textarea { border-radius: 9px; }
+#app[data-view="room"] #page .tabs .tab.active, #app[data-view="room"] #page .tab.is-on { color: #0b6681; }
+#app[data-view="room"] #page .notice { border-radius: 12px; }
+#app[data-view="room"] #page .cap-page { max-width: none; }
+#app[data-view="room"] #foot { display: none; }
+
+@keyframes stgRailIn { from { opacity: .2; transform: scale(.7); } to { opacity: 1; transform: scale(1); } }
+@media (max-width: 1180px) {
+  #app[data-view="room"] > .main { margin-left: 94px; }
+  #app[data-view="room"] > #sidebar { width: 80px; }
+  #app[data-view="room"] #page { padding: 12px 12px 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app[data-view="room"] > #sidebar .rail-nav .nav-item.active .rail-ico svg { animation: none; }
+}

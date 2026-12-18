@@ -1,0 +1,115 @@
+{
+  "id": "peak-purple",
+  "name": "巅峰紫金",
+  "en": "PEAK PURPLE · VIOLET & GOLD",
+  "description": "银白磨砂玻璃舞台 + 紫色与流光金水晶翼（紫 / 金替换红 / 蓝），用于总决赛、巅峰对决与 MVP 高光时刻",
+  "dark": false,
+  "fonts": {
+    "display": "'Bahnschrift','DIN Alternate','Arial Narrow','Microsoft YaHei',sans-serif",
+    "body": "'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif"
+  },
+  "tokens": {
+    "--bg-0": "#f4f1fb",
+    "--bg-1": "#fbf9ff",
+    "--bg-2": "#e3daf5",
+    "--panel": "rgba(252,250,255,.88)",
+    "--panel-solid": "#ffffff",
+    "--panel-2": "rgba(235,226,255,.86)",
+    "--line": "rgba(110,75,180,.22)",
+    "--line-strong": "rgba(120,80,200,.48)",
+    "--text": "#1c0f3a",
+    "--text-dim": "#57407e",
+    "--text-mute": "#8471a8",
+    "--primary": "#7c4dff",
+    "--primary-2": "#a879ff",
+    "--accent": "#f0b020",
+    "--accent-2": "#ffe09a",
+    "--accent-deep": "#a86a00",
+    "--accent-ink": "#2a1b00",
+    "--accent-text": "#94600a",
+    "--blue": "#6d3fe0",
+    "--red": "#b07408",
+    "--blue-ink": "#5830d6",
+    "--red-ink": "#8a5600",
+    "--live": "#b21f8f",
+    "--glow": "rgba(124,77,255,.18)",
+    "--accent-glow": "rgba(240,176,32,.35)",
+    "--ring-track": "rgba(60,40,110,.14)",
+    "--shadow": "rgba(70,45,150,.18)",
+    "--shadow-strong": "rgba(70,45,150,.26)",
+    "--grid-img": "url(\"../shared/grid-peak.svg\")",
+    "--grid-opacity": ".16",
+    "--bg-img": "url(\"../shared/bg-peak.svg\")",
+    "--stage-bg": "radial-gradient(ellipse at 12% 45%,rgba(124,77,255,.14) 0%,transparent 52%),radial-gradient(ellipse at 88% 45%,rgba(240,176,32,.16) 0%,transparent 52%),linear-gradient(160deg,#fdfbff 0%,#f4f1fb 55%,#e7def8 100%)",
+    "--bottom-shade": "rgba(60,40,110,.08)",
+    "--vs-name-1": "#1c0f3a",
+    "--pk-title-1": "#94600a",
+    "--font-display": "'Bahnschrift','DIN Alternate','Arial Narrow','Microsoft YaHei',sans-serif",
+    "--font-body": "'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif",
+    "--font-num": "'Bahnschrift','DIN Alternate','Arial Black','Microsoft YaHei',sans-serif"
+  },
+  "safeArea": {
+    "canvas": "1920x1080",
+    "titleSafe": {
+      "x": [
+        96,
+        1824
+      ],
+      "y": [
+        54,
+        1026
+      ]
+    },
+    "padding": "60px 侧边 / 44px 上下"
+  },
+  "scenes": [
+    {
+      "key": "bp",
+      "name": "BP 板",
+      "file": "scenes/bp.html",
+      "preview": "preview/bp.png"
+    },
+    {
+      "key": "lineup",
+      "name": "首发阵容",
+      "file": "scenes/lineup.html",
+      "preview": "preview/lineup.png"
+    },
+    {
+      "key": "versus",
+      "name": "对阵 / 赛前",
+      "file": "scenes/versus.html",
+      "preview": "preview/versus.png"
+    },
+    {
+      "key": "scoreboard",
+      "name": "计分板 + 数据横幅",
+      "file": "scenes/scoreboard.html",
+      "preview": "preview/scoreboard.png"
+    },
+    {
+      "key": "postmatch",
+      "name": "赛后数据",
+      "file": "scenes/postmatch.html",
+      "preview": "preview/postmatch.png"
+    },
+    {
+      "key": "mvp",
+      "name": "MVP",
+      "file": "scenes/mvp.html",
+      "preview": "preview/mvp.png"
+    },
+    {
+      "key": "peakevent",
+      "name": "巅峰对决",
+      "file": "scenes/peakevent.html",
+      "preview": "preview/peakevent.png"
+    },
+    {
+      "key": "eventinfo",
+      "name": "赛事信息",
+      "file": "scenes/eventinfo.html",
+      "preview": "preview/eventinfo.png"
+    }
+  ]
+}

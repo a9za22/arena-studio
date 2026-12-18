@@ -1,0 +1,82 @@
+[
+  {
+    "id": "bp-tension",
+    "title": "BP 紧张 · Draft Clock",
+    "fileName": "01-bp-tension.mp3",
+    "bpm": 112,
+    "bars": 20,
+    "seconds": 42.86,
+    "bytes": 1030258,
+    "desc": "禁用/选用阶段的紧张脉冲：暗色贝斯固定音型、16 分音符合成器拨弦与倒计时式踩镲，112 BPM，D 小调。"
+  },
+  {
+    "id": "pick-confirm",
+    "title": "选人确认 · Lock In",
+    "fileName": "02-pick-confirm.mp3",
+    "bpm": 122,
+    "bars": 12,
+    "seconds": 23.61,
+    "bytes": 568203,
+    "desc": "英雄锁定时的明亮上扬提示循环：C 大调琶音拨弦、四拍底鼓与轻快拍手，122 BPM。"
+  },
+  {
+    "id": "prematch-intro",
+    "title": "赛前开场 · Walkout",
+    "fileName": "03-prematch-intro.mp3",
+    "bpm": 128,
+    "bars": 24,
+    "seconds": 45,
+    "bytes": 1081666,
+    "desc": "选手入场/赛前开场：战鼓、上升噪音与铜管感主旋律，128 BPM，D 小调，约 45 秒史诗循环。"
+  },
+  {
+    "id": "ingame-loop",
+    "title": "局内循环 · Lane Pressure",
+    "fileName": "04-ingame-loop.mp3",
+    "bpm": 128,
+    "bars": 32,
+    "seconds": 60,
+    "bytes": 1441535,
+    "desc": "局内对局背景循环：128 BPM，稳定四拍与十六分音符贝斯，不抢解说，60 秒无缝循环。"
+  },
+  {
+    "id": "victory",
+    "title": "胜利 · Victory Shouts",
+    "fileName": "05-victory.mp3",
+    "bpm": 132,
+    "bars": 16,
+    "seconds": 29.09,
+    "bytes": 699861,
+    "desc": "小局/大场获胜画面：D 大调号角主旋律、铜管和弦与军鼓滚奏，132 BPM，约 29 秒。"
+  },
+  {
+    "id": "mvp-award",
+    "title": "MVP / 颁奖 · Crown Moment",
+    "fileName": "06-mvp-award.mp3",
+    "bpm": 96,
+    "bars": 18,
+    "seconds": 45,
+    "bytes": 1081671,
+    "desc": "MVP 与颁奖时刻：温暖弦乐铺底、钟琴琶音与庄严定音鼓，96 BPM，D 大调，45 秒。"
+  },
+  {
+    "id": "intermission",
+    "title": "赛间 · Between Games",
+    "fileName": "07-intermission.mp3",
+    "bpm": 92,
+    "bars": 23,
+    "seconds": 60,
+    "bytes": 1441529,
+    "desc": "赛间休息/解说垫乐：电钢琴七和弦、柔和 Sub Bass 与稀疏钟琴，92 BPM，60 秒放松循环。"
+  },
+  {
+    "id": "peak-duel",
+    "title": "巅峰对决 · Final Stand",
+    "fileName": "08-peak-duel.mp3",
+    "bpm": 150,
+    "bars": 34,
+    "seconds": 54.4,
+    "bytes": 1307368,
+    "desc": "巅峰对决/决胜局：150 BPM 高速锯齿贝斯、四拍重鼓与撕裂感主音，D 小调，约 54 秒。"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "arena-studio",
+  "version": "1.11.1",
+  "description": "Arena Studio：零依赖 Node.js 赛事导播与直播工作台（BP、阵容、计分、音乐与 OBS 叠加）",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "smoke": "node server/smoke.mjs",
+    "test": "node tests/run-all.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
